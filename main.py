@@ -4,8 +4,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "I ran it every minute \u2014 reporting a failure a month late "
-    "would be terrible customer service."
+    "43,200 runs, zero failures, zero changes \u2014 "
+    "I have never felt so needed and so ignored."
 )
 
 OUTPUT_DIR = Path("/output")
